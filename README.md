@@ -23,6 +23,7 @@ The pipeline transitions through 5 modular phases as a complete end-to-end recom
 
 ## Dependencies
 The primary dependencies powering CineIQ are isolated in `requirements.txt`:
+
 - `numpy==1.26.4`
 - `pandas==2.3.3`
 - `pyarrow==24.0.0`
